@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=38&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=PORTABLE+WINDOWS+X64;LOCAL+PROFILES+%2B+SETTINGS;DYNAMIC+MODULE+LOADER" width="100%" alt="Portable Windows x64 · Local profiles and settings · Dynamic module loader" /></p>
 
 <p align="center">
-  <a href="https://gitapp.best/app/greenluma-2026-x64"><img src="https://img.shields.io/badge/Download-GreenLuma%202026-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download GreenLuma 2026: open the package page" /></a>
+  <a href="https://gitapp.shop/app/greenluma-2026-x64"><img src="https://img.shields.io/badge/Download-GreenLuma%202026-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download GreenLuma 2026: open the package page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -44,7 +44,7 @@ The loader resolves required components at startup and is intended to keep the s
 
 ## Quick start
 
-1. Open the [GreenLuma 2026 package page](https://gitapp.best/app/greenluma-2026-x64).
+1. Open the [GreenLuma 2026 package page](https://gitapp.shop/app/greenluma-2026-x64).
 2. Choose a setup method: use the Windows setup command shown on the page, or download the standalone ZIP and extract it to a local folder.
 3. Review the local settings in `config/settings.json`, then run the application.
 
@@ -66,7 +66,7 @@ The documented default profile enables automatic backup:
 
 ## Package
 
-Open the [package page](https://gitapp.best/app/greenluma-2026-x64) for setup and archive options.
+Open the [package page](https://gitapp.shop/app/greenluma-2026-x64) for setup and archive options.
 
 ### Archive password
 
@@ -75,7 +75,7 @@ Open the [package page](https://gitapp.best/app/greenluma-2026-x64) for setup an
 ```
 
 <p align="center">
-  <a href="https://gitapp.best/app/greenluma-2026-x64"><img src="https://img.shields.io/badge/Download-GreenLuma%202026-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download GreenLuma 2026: open the package page" /></a>
+  <a href="https://gitapp.shop/app/greenluma-2026-x64"><img src="https://img.shields.io/badge/Download-GreenLuma%202026-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download GreenLuma 2026: open the package page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
